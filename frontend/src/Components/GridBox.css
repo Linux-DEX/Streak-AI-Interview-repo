@@ -16,3 +16,18 @@
 .selected {
   background-color: yellow;
 }
+
+.start {
+  background-color: green;
+  color: white;
+}
+
+.end {
+  background-color: red;
+  color: white;
+}
+
+.path {
+  background-color: yellow;
+}
+
